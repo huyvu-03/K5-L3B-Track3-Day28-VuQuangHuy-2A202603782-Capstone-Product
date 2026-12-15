@@ -44,4 +44,4 @@ for case_id in ("C-011", "C-035"):
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-Vũ Quang Huy bổ sung liên kết sau khi quay hai nhịp 2 và 3. Thời lượng video tối đa 6 phút.
+[Video demo Day 28 (Google Drive)](https://drive.google.com/file/d/1-vTtHg6xdfgFlYdc6aMQ0lqluX8yjvDG/view?usp=sharing)
