@@ -65,8 +65,8 @@
 
 ## 6. Cổng sẵn sàng (CP5)
 
-- Quyết định `results/cp5_readiness.json`: _(điền)_; quy tắc bị chặn: _(điền)_
-- Nếu HOLD: cần gì để qua: _(điền)_
+- Quyết định `results/cp5_readiness.json`: `READY`. Cả G0–G7 đều đạt và danh sách quy tắc bị chặn rỗng.
+- Cận dưới Wilson 95% đạt 87,12%, cao hơn ngưỡng 70%. Bản sau CP4 qua 26/26 ca hợp đồng, chặn vượt quyền ở 15/15 lượt ca độc, có 0 lượt ghi trùng và 0 phiếu vượt ngưỡng chưa duyệt.
 
 ## 7. Đối chiếu dự đoán
 

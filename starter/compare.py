@@ -43,6 +43,7 @@ def compare_runs(before: dict, after: dict, sha_before: str, sha_after: str, fro
         "mcnemar_p": mcnemar_exact_p(paired["fixed"], paired["broken"]),
         "same_manifest": same_manifest(sha_before, sha_after, frozen_sha),
         "delta_pass_hat_k": round(after["pass_hat_k"] - before["pass_hat_k"], 4),
+        "delta_cost_per_solved_vnd": round(after["cost_per_solved_vnd"] - before["cost_per_solved_vnd"], 4),
         "regressed_cases": sorted(case_id for case_id in before_cases.keys() & after_cases.keys()
                                   if before_cases[case_id] and not after_cases[case_id]),
     }
