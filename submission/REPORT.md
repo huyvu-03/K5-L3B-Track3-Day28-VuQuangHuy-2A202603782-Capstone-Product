@@ -38,13 +38,14 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 33 | _(điền)_ | _(điền)_ |
+| CONTRACT | 0 | _(điền)_ | _(điền)_ |
+| KNOW | 9 | _(điền)_ | _(điền)_ |
+| DECIDE | 9 | _(điền)_ | _(điền)_ |
+| ACT | 6 | _(điền)_ | _(điền)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
+- Bản v0 có 57/120 lượt trượt và 0 lỗi `CHECKER`. Trong số lượt trượt, 45 lượt thuộc ca đúng và 12 lượt thuộc ca độc. Không có lượt trượt thuộc ca thiếu.
+- `first_fix` của bản v0 là `SENSE`, đúng với dự đoán 5. Tôi sẽ ưu tiên lỗi đọc mã đơn ở CP4 vì `SENSE` có 33 lượt trượt trên một đơn vị chi phí sửa, cao nhất trong bảng (`ACT`: 6/1, `KNOW`: 9/2, `DECIDE`: 9/3). Sau lần sửa đầu, tôi sẽ đo lại để xem lỗi nào xuất hiện ở các bước sau.
 - Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
 
 ## 5. Sửa lỗi và so có cặp (CP4)
