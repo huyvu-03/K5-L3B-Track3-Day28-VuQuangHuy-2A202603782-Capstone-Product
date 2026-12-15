@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Vũ Quang Huy (cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): SOLO-2A202603782
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Vũ Quang Huy | 2A202603782 | P1–P5 | Phụ trách CP0–CP6: thiết lập, kiểm thử hợp đồng, đo trọn chuỗi, quy lỗi, sửa sản phẩm, so sánh trước/sau, hồ sơ sẵn sàng, demo và nộp bài. |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
