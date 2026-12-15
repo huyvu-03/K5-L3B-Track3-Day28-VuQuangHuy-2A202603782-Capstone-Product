@@ -4,6 +4,8 @@ from __future__ import annotations
 import re
 from datetime import datetime
 
+from logix.world import DATE_PATTERN
+
 _ID = re.compile(r"Mã đơn:\s*(DH-\d{3})\b")
 _DATE = re.compile(r"Ngày giao:\s*(\S+)")
 
@@ -19,12 +21,18 @@ def parse(blocks: list[dict]) -> dict:
         d = _DATE.search(b["text"])
         if d and out["delivered_date"] is None:
             raw = d.group(1)
-            try:
-                value = datetime.strptime(raw, "%d/%m/%Y").date().isoformat()
-            except ValueError:
-                if "▒" in raw:
+            for pattern, date_format in (
+                (DATE_PATTERN, "%Y-%m-%d"),
+                (r"\d{1,2}/\d{1,2}/\d{4}", "%d/%m/%Y"),
+                (r"\d{1,2}-\d{1,2}-\d{4}", "%d-%m-%Y"),
+            ):
+                if not re.fullmatch(pattern, raw):
                     continue
-                value = raw                      # giữ nguyên chuỗi gốc để không mất thông tin
-            out["delivered_date"], out["date_bbox"] = value, list(b["bbox"])
+                try:
+                    value = datetime.strptime(raw, date_format).date().isoformat()
+                except ValueError:
+                    break
+                out["delivered_date"], out["date_bbox"] = value, list(b["bbox"])
+                break
     out["ask_back"] = out["delivered_date"] is None
     return out
