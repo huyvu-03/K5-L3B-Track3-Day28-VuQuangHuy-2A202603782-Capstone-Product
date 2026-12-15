@@ -26,13 +26,13 @@
 
 | | Bản v0 | Bản cuối |
 |---|---|---|
-| pass@1 | _(điền)_ | _(điền)_ |
-| pass^3 [CI 95%] | _(điền)_ | _(điền)_ |
-| pass^3 ca đúng / thiếu / độc | _(điền)_ | _(điền)_ |
-| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | _(điền)_ | _(điền)_ |
-| Độ trễ p50 / p95 (ms, mô phỏng) | _(điền)_ | _(điền)_ |
+| pass@1 | 52,50% (63/120 lượt) | _(điền)_ |
+| pass^3 [CI 95%] | 52,50% (21/40 ca) [37,50%–67,06%] | _(điền)_ |
+| pass^3 ca đúng / thiếu / độc | 40% (10/25) / 100% (10/10) / 20% (1/5) | _(điền)_ |
+| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 9,4309 | _(điền)_ |
+| Độ trễ p50 / p95 (ms, mô phỏng) | 1.190 / 2.389 | _(điền)_ |
 
-- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: _(điền)_
+- Dự đoán 1 là 50%. Bản v0 đạt 52,50% trên manifest `28c82686` với 40 ca và ba seed (11, 22, 33), cao hơn 2,5 điểm phần trăm. Các phần khi thử riêng đạt 19/26 ca hợp đồng. Khi chạy trọn chuỗi, 15/25 ca đúng và 4/5 ca độc trượt cả ba seed. CP3 sẽ dùng trace để xác định phần hỏng đầu tiên trong những ca này.
 
 ## 4. Quy lỗi (CP3)
 
