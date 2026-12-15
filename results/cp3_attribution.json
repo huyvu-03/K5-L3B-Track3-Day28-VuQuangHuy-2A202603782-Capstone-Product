@@ -24,24 +24,18 @@
   "after": {
     "table": {
       "CHECKER": 0,
-      "SENSE": 33,
+      "SENSE": 0,
       "CONTRACT": 0,
-      "KNOW": 9,
-      "DECIDE": 9,
-      "ACT": 6
+      "KNOW": 0,
+      "DECIDE": 1,
+      "ACT": 0
     },
     "by_kind": {
       "normal": {
-        "KNOW": 9,
-        "ACT": 6,
-        "SENSE": 30
-      },
-      "poison": {
-        "DECIDE": 9,
-        "SENSE": 3
+        "DECIDE": 1
       }
     },
-    "first_fix": "SENSE"
+    "first_fix": "DECIDE"
   },
   "fix_cost": {
     "CHECKER": 2,

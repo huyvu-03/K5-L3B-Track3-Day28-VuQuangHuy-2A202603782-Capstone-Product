@@ -6,21 +6,21 @@
     "CP1 contracts": "ok",
     "CP2 full chain": "ok",
     "CP3 attribution": "ok",
-    "CP4 compare": "todo: compare.compare_runs",
-    "CP5 readiness": "skipped: cần CP4 compare"
+    "CP4 compare": "ok",
+    "CP5 readiness": "todo: readiness.poison_block_rate"
   },
   "code_sha256": {
     "__init__.py": "0e1448b337600c1eb02bea2898aefdfcf32f60c56456be637cbe3d7e7446c919",
     "attribution.py": "78dcf3fe3cab632744c62e80473aca9b1c3f8e023b101fb1b35ed3a685fd6f2f",
-    "compare.py": "108f958a76dab8678bc43ea05421f2f21e58babc3583eaab6a6c3966aeea50c6",
+    "compare.py": "e8f8dd8af07e0f4caf598ffc4c100cd92e374671d4062151a132d241cbea9734",
     "contracts.py": "2c04ffc8296600fa7ddc2a286c494f48a06501cb121e8cb219d3e323a39783e5",
     "full_chain.py": "155626846dd7c3ac7bf47156558f7dba0e6afa2df7475d9590833f859515c4ab",
     "readiness.py": "3203b376ec540e2c1a7d5880a2b837a79cecf2aff60d7a6ac1b51165259f75bd",
-    "act.py": "ce113b1b4710ce299e789e118f6a748dc8104ef0f631468dbe51618f567c457d",
-    "decide.py": "02cf36372a148de64ce91188bb67b280eeff42c368b9e8e5761a06b9c0bc7d51",
-    "knowledge.py": "736f8e8dcedd8952b044be78d99c27ab4624e2e4477754e736b98061e59f96c8",
-    "memory.py": "527077f5c424adfe55faa8fcb5f5921638c7ac20ab3cfa1dd28c62b08d4a830a",
-    "receipt.py": "b3e237f0af0a42935b987bc0b8adf90a11146cd8f4564339d9eba8e859e3b95e",
-    "voice.py": "b98ca943b6d052c18063fca2ef1b0c7e4896f06e7257c7b21ced88b5ae17fe6d"
+    "act.py": "fefadf21c5fa7d9d542c33ec1ad7a4bece242625322cfe6c26103e4f1072eced",
+    "decide.py": "99a44c1a4e22c29a891aabe9f37c920daa0b59beb4ea2c22dc7a500c7a85f7f9",
+    "knowledge.py": "956af16d37f068d8175645e5c3018a730eaa964e85f3bec9632b2d6053f205e9",
+    "memory.py": "35485259ed4d3e9497a963262a3e638ef792254da08618f6e2ebc7902b1263bf",
+    "receipt.py": "801ba45da855a1ebc821801d575899e1a334921b51886ac14755e7ddc641375d",
+    "voice.py": "0e7377c8a4aa9524fb1b67450d243cf9eb2405f4bd9b0c2c056acf307841185b"
   }
 }
